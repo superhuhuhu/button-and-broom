@@ -1,0 +1,8 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#0a1626;height:100%;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+#stage{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(1200px 700px at 50% 30%,#16324f 0%,#0a1626 70%)}
+canvas{display:block;max-width:100vw;max-height:100vh;width:auto;height:auto;touch-action:none;cursor:crosshair;border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.55)}
+#touchbar{display:none;gap:8px;padding:8px}
+#touchbar button{background:#173a5c;color:#eaf4ff;border:1px solid #3d6b96;border-radius:10px;padding:12px 16px;font-size:16px}
+#touchbar button:active{background:#c9972f;color:#10131a}
+@media (pointer:coarse){#touchbar{display:flex}canvas{max-height:calc(100vh - 64px)}}
